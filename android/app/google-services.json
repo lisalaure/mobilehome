@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269886169464",
+    "project_id": "empire-immo",
+    "storage_bucket": "empire-immo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269886169464:android:6cb4df69eb0d99fc44288d",
+        "android_client_info": {
+          "package_name": "com.example.mobilehome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpkAVZq2_oGtc6yZ8LnTjNT_rtCxe0Kyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
